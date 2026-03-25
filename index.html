@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christine Sun Kim Survey Kiosk</title>
+  <style>
+    :root {
+      --csk-orange: #ff6438;
+      --csk-black: #000000;
+      --csk-white: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--csk-black);
+      font-family: Helvetica, Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    .home-link {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+      background: var(--csk-black);
+    }
+
+    .poster {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      background: var(--csk-black);
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <a class="home-link" href="survey.html" aria-label="Open Christine Sun Kim visitor survey">
+    <span class="sr-only">Tap anywhere to open the survey</span>
+    <img src="CSK_survey.png" alt="Christine Sun Kim visitor survey start screen" class="poster" />
+  </a>
+</body>
+</html>

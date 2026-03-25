@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christine Sun Kim Survey</title>
+  <style>
+    :root {
+      --csk-orange: #ff6438;
+      --csk-black: #000000;
+      --csk-white: #ffffff;
+      --button-height: 72px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--csk-black);
+      color: var(--csk-white);
+      font-family: Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .survey-shell {
+      flex: 1;
+      min-height: 0;
+      padding: 20px 20px 0;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .survey-frame {
+      min-height: calc(100vh - var(--button-height) - 20px);
+      background: var(--csk-black);
+      border: 2px solid var(--csk-orange);
+      border-radius: 20px 20px 0 0;
+      padding: 16px;
+    }
+
+    .back-bar {
+      position: sticky;
+      bottom: 0;
+      width: 100%;
+      background: var(--csk-black);
+      border-top: 2px solid var(--csk-orange);
+      padding: 12px 20px 16px;
+    }
+
+    .back-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-width: 180px;
+      min-height: 44px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      border: 2px solid var(--csk-orange);
+      background: var(--csk-black);
+      color: var(--csk-orange);
+      text-decoration: none;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+    }
+
+    .back-button:active,
+    .back-button:hover,
+    .back-button:focus {
+      background: var(--csk-orange);
+      color: var(--csk-black);
+      outline: none;
+    }
+
+    .fallback-link {
+      display: none;
+      margin-top: 14px;
+      color: var(--csk-white);
+      font-size: 14px;
+    }
+
+    .fallback-link a {
+      color: var(--csk-orange);
+    }
+
+    @media (max-width: 900px) {
+      .survey-shell { padding: 12px 12px 0; }
+      .survey-frame { padding: 10px; border-radius: 16px 16px 0 0; }
+      .back-bar { padding: 10px 12px 14px; }
+      .back-button { width: 100%; font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="survey-shell">
+    <div class="survey-frame" id="survey-container" aria-label="Christine Sun Kim survey form">
+      <script>
+        (function(t,e,s,n){
+          var o,a,c;
+          t.SMCX=t.SMCX||[];
+          e.getElementById(n)||(
+            o=e.getElementsByTagName(s),
+            a=o[o.length-1],
+            c=e.createElement(s),
+            c.type="text/javascript",
+            c.async=!0,
+            c.id=n,
+            c.src="https://widget.surveymonkey.com/collect/website/js/tRaiETqnLgj758hTBazgd5M58tggxeII7bOlSeQcq8DUpDIJUablxn_2B3HmdK52K7.js",
+            a.parentNode.insertBefore(c,a)
+          )
+        })(window,document,"script","smcx-sdk");
+      </script>
+      <a style="font: 12px Helvetica, sans-serif; color: #999; text-decoration: none;" href="https://www.surveymonkey.com">Create your own user feedback survey</a>
+      <p class="fallback-link" id="fallback-link">If the embedded survey does not load, open it directly in a browser tab: <a href="https://widget.surveymonkey.com/collect/website/js/tRaiETqnLgj758hTBazgd5M58tggxeII7bOlSeQcq8DUpDIJUablxn_2B3HmdK52K7.js" target="_blank" rel="noopener">Open survey</a></p>
+    </div>
+  </main>
+
+  <div class="back-bar">
+    <a class="back-button" href="index.html" aria-label="Go back to the home page">← Back</a>
+  </div>
+</body>
+</html>
