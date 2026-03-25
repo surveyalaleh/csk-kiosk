@@ -1,43 +1,36 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Christine Sun Kim Survey Kiosk</title>
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  />
+  <title>Christine Sun Kim Survey</title>
   <style>
-    :root {
-      --csk-orange: #ff6438;
-      --csk-black: #000000;
-      --csk-white: #ffffff;
-    }
-
-    * { box-sizing: border-box; }
-
     html, body {
       margin: 0;
       padding: 0;
       width: 100%;
       height: 100%;
-      background: var(--csk-black);
-      font-family: Helvetica, Arial, sans-serif;
+      background: #000;
       overflow: hidden;
+      font-family: Arial, Helvetica, sans-serif;
     }
 
     .home-link {
       display: block;
       width: 100vw;
       height: 100vh;
-      background: var(--csk-black);
+      background: #000;
     }
 
-    .poster {
+    .home-image {
       width: 100%;
       height: 100%;
       object-fit: contain;
       display: block;
-      background: var(--csk-black);
-      user-select: none;
-      -webkit-user-drag: none;
+      background: #000;
     }
 
     .sr-only {
@@ -54,9 +47,13 @@
   </style>
 </head>
 <body>
-  <a class="home-link" href="survey.html" aria-label="Open Christine Sun Kim visitor survey">
-    <span class="sr-only">Tap anywhere to open the survey</span>
-    <img src="CSK_survey.png" alt="Christine Sun Kim visitor survey start screen" class="poster" />
+  <a class="home-link" href="survey.html" aria-label="Open Christine Sun Kim survey">
+    <span class="sr-only">Open survey</span>
+    <img
+      class="home-image"
+      src="CSK_survey.png"
+      alt="All Day Christine Sun Kim All Night. We’d love to learn about your visit!"
+    />
   </a>
 </body>
 </html>
